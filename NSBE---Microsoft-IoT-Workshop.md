@@ -15,11 +15,25 @@ This workshop contains content for the Cloud City IoT Hack, an event that will p
 
 ## For Pamela:
 
+**What is NSBE Nationals?**
+
+The National Society of Black Engineers host an annual national conference used to showcase black students and professionals who are currently in a STEM field. Every year at nationals, several companies come out to host workshops, hackathons, panel events and to recruit as well. As a previous student member of NSBE, I truly understand the impact this conference has on students in making their decisions on technology focuses as well as future jobs. In the past, our team has gone to Nationals for recruiting, but I would like to take it one step further and get students on our platform by hosting a workshop.
+
+**Overview of the Event:**
+
+At this workshop, we will be running students through three IoT labs that are derived from previous Cloud IoT Hacks our team has previously run. The workshop will have more involvement from our team, but will still allow the students to work at their pace.  
+
 **What is different from Cloud Hacks IoT?:**
 - Students will not rely on VS Code/Visual Studio but rather edit & deploy all code from the Arduino IDE, command line and the Azure portal.
 - Students will also not be deploying their own UWP app. This helps eliminate students with a MAC feeling as though they cant fully finish the workshop
 - All code (aside from the Arduino sketches) will be written in JavaScript (Node to be exact). Not all students attending this workshop will be CS students or even extremely skilled in coding. JavaScript is an easy language to get into if you are a beginner to developing
 - We did not want to make this workshop as Window focused as it was before. We wanted everyone with diff machines to be able to run this workshop
+
+**How is this different/same from previous NodeBots workshops run by our team:?**
+- With NodeBots workshops, the attendees did not run code DIRECTLY on the board. This changes by pushing and running actual C code on the MX Chip
+- NodeBots workshops required bringing in hardware from Particle, rather this workshop will include our own product!
+- NodeBots did not have much interaction with Azure and only really implemented basic solutions found in the Microsoft docs. The focus fell more on the Johnny Five aspect of the workshop than Azure. This workshop will be more Azure focused and allow students to look beyond basic implementations.
+- We will hopefully bring attendees the same result of a fun, interactive, hands on  workshop.
 
 **How will the workshop run?**
 - I want students to be able to pick between running through this tutorial on their own or someone on the team also demoing for first timers
@@ -37,6 +51,19 @@ This workshop contains content for the Cloud City IoT Hack, an event that will p
 **Information still needed:**
 - How many students can fit into the room?
 - Will we need to implement our own internet source for the MXChips to function properly?
+
+**What is needed from our team?**
+- A supply of MXChips for the workshop (estimating 50)
+- Azure passes
+- A team of 4-5 people to help run the workshop smoothly
+
+**Moving Forward**
+- Completion of Wiki -- Feb 23
+- Finalize Supplies count -- Feb 28
+- Testing IoT workshop Code -- Week of March 5th
+- 3 full run throughs of workshop -- Week of March 12
+- Head to Nationals -- March 23
+
 
 
 
